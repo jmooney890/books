@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connecting to Reel Studio</title><meta name="robots" content="noindex">
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:520px;margin:60px auto;padding:0 18px;color:#1d1b18}</style></head>
+<body><p>Connecting TikTok to Reel Studio on your computer...</p>
+<p><a id="go" href="#">Continue</a> if nothing happens. Reel Studio must be running.</p>
+<script>
+var target = "http://localhost:5050/connect/tiktok/callback" + window.location.search;
+document.getElementById("go").href = target;
+window.location.replace(target);
+</script></body></html>
